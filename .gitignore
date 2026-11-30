@@ -1,0 +1,8 @@
+# Personal CV: contains contact details, so it stays out of the repository
+CV_Jorge_Perez_Garralda.pdf
+CV_*.pdf
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
